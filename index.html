@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="bn">
+<head>
+    <meta charset="UTF-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1.0" />
+    <title>মেস হাজিরা, মিল ও বাজার হিসাব</title>
+    <link rel="stylesheet" href="style.css" />
+</head>
+<body>
+    <header>
+        <h1>মেস হাজিরা, মিল ও বাজার হিসাব</h1>
+        <p>৩৫–৪০ জনের মাসিক ব্যবস্থাপনা</p>
+    </header>
+
+    <main class="container">
+        <section class="stats">
+            <div class="stat-box"><span>মোট সদস্য</span><strong id="totalMembers">0</strong></div>
+            <div class="stat-box"><span>মোট মিল</span><strong id="totalMeals">0</strong></div>
+            <div class="stat-box"><span>মোট বাজার</span><strong id="totalBazaar">0 ৳</strong></div>
+            <div class="stat-box"><span>মিল রেট</span><strong id="mealRate">0.00 ৳</strong></div>
+        </section>
+
+        <section class="card">
+            <h2>সদস্য যোগ করুন</h2>
+            <div class="row">
+                <input id="memberName" type="text" placeholder="সদস্যের নাম" />
+                <input id="memberDeposit" type="number" placeholder="জমা (৳)" value="0" />
+                <button onclick="addMember()">যোগ করুন</button>
+            </div>
+        </section>
+
+        <section class="card">
+            <h2>দৈনিক বাজার খরচ</h2>
+            <div class="row">
+                <input id="bazaarDate" type="date" />
+                <input id="bazaarItem" type="text" placeholder="বাজারের বিবরণ" />
+                <input id="bazaarCost" type="number" placeholder="টাকা (৳)" />
+                <button onclick="addBazaar()">হিসাবে যোগ</button>
+            </div>
+            <ul id="bazaarList" class="list"></ul>
+        </section>
+
+        <section class="card">
+            <h2>হাজিরা ও মিল তালিকা (হ্যাঁ / না)</h2>
+            <div class="table-wrap">
+                <table>
+                    <thead>
+                        <tr>
+                            <th>নাম</th>
+                            <th>উপস্থিত</th>
+                            <th>মিল</th>
+                            <th>জমা (৳)</th>
+                            <th>খরচ (৳)</th>
+                            <th>বাকি/পাওনা</th>
+                            <th>মুছুন</th>
+                        </tr>
+                    </thead>
+                    <tbody id="memberTable"></tbody>
+                </table>
+            </div>
+        </section>
+    </main>
+
+    <script src="app.js"></script>
+</body>
+</html>
